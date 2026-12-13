@@ -1,0 +1,4 @@
+"","mRNA","miRNA","Proteomics"
+"mRNA",0,0.1,0.1
+"miRNA",0.1,0,0.1
+"Proteomics",0.1,0.1,0

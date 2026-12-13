@@ -1,0 +1,3 @@
+Omics,Samples,Features,Missing_values,Missing_percent,Infinite_values,Duplicate_samples,Duplicate_features,Missing_feature_IDs,Zero_variance_features,Near_zero_variance_features,Undefined_variance_features
+mRNA,70,200,0,0,0,FALSE,FALSE,0,0,0,0
+miRNA,70,184,0,0,0,FALSE,FALSE,0,0,0,0

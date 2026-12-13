@@ -1,0 +1,6 @@
+Dataset,Omics,Samples,Features
+Training,mRNA,150,200
+Training,miRNA,150,184
+Training,Proteomics,150,142
+Testing,mRNA,70,200
+Testing,miRNA,70,184

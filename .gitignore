@@ -1,0 +1,25 @@
+# OS and RStudio files
+.DS_Store
+__MACOSX/
+._*
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+.env
+# Generated data and models
+/data/*
+!/data/.gitkeep
+*.rds
+*.RDS
+*.hdf5
+# Sample-level outputs
+/results/01_data_exploration/PCA_scores_*.csv
+/results/02_preprocessing/training_sample_qc.csv
+/results/02_preprocessing/candidate_outliers.csv
+/results/02_preprocessing/stratified_cv_folds.csv
+/results/03_MOFA_analysis/factor_scores.csv
+# Duplicate or extra plots
+/figures/02_preprocessing/*.png
+/figures/03_MOFA_analysis/04_top_weights_1.pdf

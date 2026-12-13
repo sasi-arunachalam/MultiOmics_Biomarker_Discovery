@@ -1,0 +1,11 @@
+factor,mean_r2,active_views,strongest_view,classification
+Factor1,14.201001326243082,3,mRNA,Shared
+Factor2,6.857466697692871,2,mRNA,Shared
+Factor3,5.253450075785318,1,Proteomics,View-specific
+Factor4,4.953879117965698,1,miRNA,View-specific
+Factor5,3.4677207469940186,1,mRNA,View-specific
+Factor6,3.1380156675974527,0,mRNA,Low variance
+Factor7,3.0062178770701093,1,Proteomics,View-specific
+Factor8,2.7034203211466474,1,miRNA,View-specific
+Factor9,2.679159243901571,0,mRNA,Low variance
+Factor10,2.1589815616607666,0,miRNA,Low variance

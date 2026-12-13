@@ -1,0 +1,7 @@
+Dataset,Subtype,Patients,Percentage
+Testing,Basal,21,30
+Testing,Her2,14,20
+Testing,LumA,35,50
+Training,Basal,45,30
+Training,Her2,30,20
+Training,LumA,75,50

@@ -1,0 +1,7 @@
+cohort,block,n_samples,available,feature_count,observed_features
+Training,mRNA,150,TRUE,200,200
+Training,miRNA,150,TRUE,184,184
+Training,Proteomics,150,TRUE,142,142
+Testing,mRNA,70,TRUE,200,200
+Testing,miRNA,70,TRUE,184,184
+Testing,Proteomics,70,FALSE,142,0

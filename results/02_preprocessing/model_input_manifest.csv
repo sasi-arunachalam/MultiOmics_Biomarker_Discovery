@@ -1,0 +1,4 @@
+method,training_views,test_observed_views,training_features,test_observed_features,orientation,scaling
+DIABLO,3,2,526,384,samples x features,Internal scale=TRUE
+DIABLO two-view benchmark,2,2,384,384,samples x features,Internal scale=TRUE
+MOFA+,3,2,526,384,features x samples,Training feature z-score; scale_views=FALSE

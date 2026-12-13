@@ -1,0 +1,4 @@
+block,samples,distribution_flags,pca_flags,any_flag
+Proteomics,150,2,4,5
+mRNA,150,0,1,1
+miRNA,150,1,0,1
